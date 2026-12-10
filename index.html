@@ -1,18 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>介绍 | Merach Design System</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>介绍 | Merach Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f6f6;
+      --fg: #18181b;
+      --surface: #ffffff;
+      --muted: #65656e;
+      --accent: #006fee;
+      --border: #e4e4e7;
+      --primary: #14c3ff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; background: var(--bg); color: var(--fg); }
+    header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 10; }
+    .logo { font-weight: 700; font-size: 18px; }
+    main { max-width: 900px; margin: 40px auto; padding: 0 24px; }
+    h1 { font-size: 32px; font-weight: 700; margin: 0 0 16px; }
+    .lead { font-size: 18px; color: var(--muted); line-height: 1.6; }
+    .section { margin: 48px 0; }
+    h2 { font-size: 24px; margin: 0 0 16px; }
+    ul { padding-left: 20px; line-height: 1.8; }
+    .layer { background: var(--surface); border-radius: 12px; padding: 20px; margin: 12px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.04); }
+    .layer strong { display: block; margin-bottom: 4px; }
+    footer { text-align: center; padding: 40px; color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MERACH Design System</div>
+    <div>CN · 明暗主题 · 搜索</div>
+  </header>
+  <main>
+    <h1>介绍</h1>
+    <p class="lead">Merach 麦瑞克全端 UI 设计系统与组件库，参考 HeroUI Native 视觉体系演进，用于构建克制、统一且流畅的品牌数字体验。</p>
+    <p>Merach Design System 参考 <a href="https://www.heroui.com/docs/native" target="_blank">HeroUI Native</a> 的柔和表面层级、微阴影质感与细腻微交互进行演进，并结合 Merach 原子设计规范 构建了从原子到页面的五层组件体系。坚持「灵活 · 降噪 · 统一」三大核心原则，覆盖官网、商城、移动端 App 与营销活动，开箱即用，亦可按业务深度定制。</p>
+    
+    <div class="section">
+      <h2>为什么构建 Merach Design System？</h2>
+      <ul>
+        <li>灵活可组合：基于原子 → 分子 → 组织 → 模板 → 页面五层架构</li>
+        <li>克制降噪美学：低噪点画布、纯白浮层与三层微阴影</li>
+        <li>品牌高度统一：统一 Design Tokens（颜色、字体、布局、圆角、效果）</li>
+        <li>细腻交互质感：轻触微缩放与平滑过渡曲线</li>
+        <li>设计与代码同源：与 Figma 源文件 1:1 映射</li>
+        <li>面向业务沉淀：内置价格标签、Banner、产品卡片等业务模块</li>
+        <li>AI 辅助开发友好：语义化命名与可复制提示词</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>原子设计五层体系</h2>
+      <div class="layer">
+        <strong>原子层 Atoms (10)</strong>
+        Logo、Colors、Typography、Layout、Radius、Icon、Effects 等全局样式规范
+      </div>
+      <div class="layer">
+        <strong>分子层 Molecules (42)</strong>
+        通用按钮、输入、选择、数据展示、局部导航与通知反馈 6 大基础控件
+      </div>
+      <div class="layer">
+        <strong>组织层 Organisms (22)</strong>
+        通用复合组件与官网/商城业务区块（Banner、Product、Brand、Accessory）
+      </div>
+      <div class="layer">
+        <strong>模板与页面层 (5)</strong>
+        Teaser、EDM、Home page 复用模板与完整 Campaign / EDM 落地页
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>常见问题</h2>
+      <p><strong>与 HeroUI Native 的关系？</strong><br>在视觉语言上参考其现代设计水准，并结合 Merach 品牌原则重新组织为五层原子组件库。</p>
+      <p><strong>与 Figma 如何同步？</strong><br>左侧 78 项规范与组件均直接对应 Figma 文件中的页面节点。</p>
+      <p><strong>目前就绪状态？</strong><br>原子层核心规范、Button/Link、Price Label、官网业务区块及模板/页面层共 24 项已建档或完成。</p>
+    </div>
+  </main>
+  <footer>
+    Merach Design System · 参考 HeroUI Native 视觉演进 · 灵活 · 降噪 · 统一<br>
+    源仓库复刻自 <a href="https://github.com/wekobear/merach-pages" target="_blank">wekobear/merach-pages</a>
+  </footer>
+</body>
 </html>
